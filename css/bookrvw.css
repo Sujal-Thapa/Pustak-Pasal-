@@ -1,0 +1,80 @@
+.book-detail-container {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: white;
+  display: flex;
+  gap: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.book-image img {
+  width: 250px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.book-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.book-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.book-author {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.book-price {
+  font-size: 18px;
+  color: #0064b2;
+  margin-bottom: 10px;
+}
+.book-description {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #444;
+  margin-bottom: 25px;
+  padding-top: 20px;
+}
+.book-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.buy-btn, .review-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.buy-btn {
+  background-color: #0064b2;
+  color: white;
+}
+
+.review-btn {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.buy-btn:hover {
+  background-color: #004e8c;
+}
+
+.review-btn:hover {
+  background-color: #ddd;
+}

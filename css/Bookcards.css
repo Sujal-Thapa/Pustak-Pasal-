@@ -1,0 +1,58 @@
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(250px,1fr));
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+.card {
+  background:white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+  text-align: center;
+}
+
+.card img {
+  max-width:100px;
+  max-height: 100px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+  font-size: 1.1rem;
+  margin: 0.4rem 0;
+  color:#333;
+}
+
+.card .price {
+  font-weight: bold;
+  color: #d9534f;
+  margin-top: 5px;
+  display: block;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.card button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.card button:hover {
+  background-color: #0064b2;
+}

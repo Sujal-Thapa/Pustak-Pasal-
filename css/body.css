@@ -1,0 +1,15 @@
+/* BODY & GENERAL STYLES */
+body {
+  background-color: #c4cbcd;
+  font-family: 'Merriweather', serif;
+}
+
+.body-container {
+  max-width:1200px;
+  margin: 40px auto;
+  padding: 0 20px;  
+}
+
+hr {
+  color: black;
+}
