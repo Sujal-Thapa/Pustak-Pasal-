@@ -17,7 +17,7 @@ if ($pidx) {
         CURLOPT_CUSTOMREQUEST => 'POST',
         CURLOPT_POSTFIELDS => json_encode(['pidx' => $pidx]),
         CURLOPT_HTTPHEADER => array(
-            'Authorization: key ce0b9c17973c49f5b6b45c63e73fe5fd',
+            'Authorization: key auth',
             'Content-Type: application/json',
         ),
     ));
