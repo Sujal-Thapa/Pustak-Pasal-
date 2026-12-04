@@ -83,7 +83,7 @@ curl_setopt_array($curl, array(
     CURLOPT_CUSTOMREQUEST => 'POST',
     CURLOPT_POSTFIELDS => $jsonData,
     CURLOPT_HTTPHEADER => array(
-        'Authorization: key ce0b9c17973c49f5b6b45c63e73fe5fd',
+        'Authorization:enter key here',
         'Content-Type: application/json',
     ),
 ));
